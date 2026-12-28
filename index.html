@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Photo2Pet：把喜欢的角色养在桌面上</title>
+<meta name="description" content="拖进一张角色图，自动抠图、分好手脚，变成会走路、会挥手、会说话的 Windows 桌宠。免费，不联网。">
+<meta property="og:title" content="把喜欢的角色养在桌面上">
+<meta property="og:description" content="拖进一张角色图，变成会走路、会挥手、会说话的 Windows 桌宠。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://desktop-pet.cc.cd/">
+<meta property="og:image" content="https://desktop-pet.cc.cd/img/share.jpg">
+<meta name="theme-color" content="#17121d">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/song.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="pet/pet-26d2f784.pack" as="fetch" crossorigin>
+<link rel="stylesheet" href="css/site-39d868e5.css">
+<link rel="modulepreload" href="js/site-6b0a4568.js">
+<link rel="modulepreload" href="js/sound-2a0fc9cd.js">
+<script>document.documentElement.classList.add("js", "closed")</script>
+</head>
+<body>
+<a class="skip" href="#play">跳到正文</a>
+
+<header class="top">
+  <a class="brand" href="#cover">Photo2Pet</a>
+  <nav aria-label="页面">
+    <a href="#play">逗逗它</a>
+    <a href="#how">怎么做</a>
+    <a href="#domain">领域</a>
+    <a href="#get">下载</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="page cover" id="cover" data-name="封面">
+  <div class="scene" aria-hidden="true"></div>
+  <h1 class="song stamp"><span>把喜欢的角色</span><span>养在桌面上</span></h1>
+  <div class="aside">
+    <p>拖进一张角色图，程序自己抠图、分好手脚。不到半分钟，它就在你的 Windows 桌面上走路、挥手、说话。</p>
+    <a class="go" href="#get">下载 Windows 版</a>
+  </div>
+  <b class="boom song" aria-hidden="true">咚</b>
+  <img class="still" fetchpriority="low" src="img/still.webp" alt="宿傩的 Q 版桌宠：粉色短发，白色和服，背后是紫色怪兽和红色火焰" width="357" height="640">
+  <i class="ground" data-ledge=".5" data-line="拖我试试|"></i>
+</section>
+
+<section class="page play" id="play" data-name="逗逗它">
+  <div class="behind" aria-hidden="true"><div class="rays"></div><b class="glyph song" id="glyph" data-c="玩">玩</b></div>
+  <div class="board">
+    <h2 class="song stamp">点哪个，它做哪个</h2>
+    <h3>动作</h3>
+    <div class="keys" id="acts"></div>
+    <h3>表情</h3>
+    <div class="keys moods" id="moods"></div>
+  </div>
+  <i class="ground" data-ledge=".5" data-line="随便点|proud"></i>
+</section>
+
+<section class="page talk" id="talk" data-name="说句话">
+  <div class="shade" aria-hidden="true"></div>
+  <form class="speech" id="speech">
+    <svg class="burst" aria-hidden="true"></svg>
+    <label for="words" class="song stamp">它说什么，你来写</label>
+    <div class="line"><input id="words" name="words" maxlength="40" autocomplete="off" placeholder="今天也别太累"><button class="plain" type="submit">说</button></div>
+    <fieldset><legend>气泡</legend><div class="keys" id="styles"></div></fieldset>
+  </form>
+  <i class="ground" data-ledge=".5" data-line="写点好听的|confused"></i>
+</section>
+
+<section class="page how" id="how" data-name="怎么做">
+  <h2 class="song stamp">你只要给它一张图</h2>
+  <ol class="strip">
+    <li class="panel one">
+      <div class="in">
+        <p class="say"><b>先给一张图</b>截图、照片、AI 画的都行。背景乱也没关系，会自动抠干净。</p>
+        <img fetchpriority="low" src="img/view-front.webp" alt="原图：宿傩的正面" width="333" height="520">
+      </div>
+    </li>
+    <li class="panel two">
+      <div class="in">
+        <p class="say"><b>手脚自己分开</b>关节也找好了。哪里不对，拖一下圆点就能改。</p>
+        <div class="parts" id="parts" role="img" aria-label="同一张图被分成身体、两只手和两条腿，关节处标着圆点"></div>
+      </div>
+    </li>
+    <li class="panel three">
+      <div class="in">
+        <p class="say"><b>放到桌面上</b>放哪儿都行。大小、名字、台词都能改，改错了能撤回。</p>
+        <div class="desk"><i></i><i></i><i></i><div class="task" data-ledge=".5" data-line="这就到家了|happy"><b></b><b></b><b></b><b></b></div></div>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="page turn" id="turn" data-name="三面图">
+  <div class="words">
+    <h2 class="song stamp"><span>有三面图，</span><span>转身更像真的</span></h2>
+    <p>走路用侧面，看风景用背面，脸不会被压扁。手上只有正面图也能做，程序里有现成的提示词，复制给 AI 画图工具就能补齐另外两面。</p>
+    <button class="plain" id="spin" type="button">让它转一圈</button>
+  </div>
+  <ul class="views" aria-label="它现在用的是哪一面">
+    <li data-look="front"><img fetchpriority="low" src="img/view-front.webp" alt="" width="333" height="520"><b>正面</b></li>
+    <li data-look="side"><img fetchpriority="low" src="img/view-side.webp" alt="" width="243" height="520"><b>侧面</b></li>
+    <li data-look="back"><img fetchpriority="low" src="img/view-back.webp" alt="" width="327" height="520"><b>背面</b></li>
+  </ul>
+  <i class="ground" data-ledge=".5" data-line="看好了|proud"></i>
+</section>
+
+<section class="page domain dark" id="domain" data-name="领域"><div class="void" aria-hidden="true"></div><h2 class="song"><span>领域展开</span><b>伏魔御厨子</b></h2><p class="cue">点哪里，斩哪里</p></section>
+
+<section class="page get dark" id="get" data-name="下载">
+  <div class="behind" aria-hidden="true"><div class="rays"></div></div>
+  <h2 class="song stamp">让它搬到你的桌面上</h2>
+  <div class="take">
+    <button class="go" id="download" type="button">下载 Windows 版</button>
+    <p id="state" role="status">免费，约 61 MB，适用于 Windows 10 和 11</p>
+  </div>
+  <dl>
+    <div><dt>不联网</dt><dd>图片只在你自己的电脑上处理，不上传，也不用注册。</dd></div>
+    <div><dt>不挡事</dt><dd>全屏看视频、玩游戏时，它会自己躲开。</dd></div>
+    <div><dt>能反悔</dt><dd>换过的图、调过的手脚，最多能往回撤十步。</dd></div>
+    <div><dt>第一次打开</dt><dd>如果 Windows 提示“已保护你的电脑”，点“更多信息”，再点“仍要运行”。</dd></div>
+  </dl>
+  <footer>
+    <p>Jackey 做的。<a href="https://jackey-lab.cc.cd/">去 Jackey’s Lab 看看</a> <a href="https://github.com/Jackey-TJU/Photo2Pet">GitHub</a></p>
+    <p>页面里的桌宠图片由 AI 生成。角色“宿傩”出自漫画《咒术回战》，版权归原作者，本站与版权方无关。</p>
+  </footer>
+  <i class="ground" data-ledge=".5" data-line="带我走|excited"></i>
+</section>
+
+<div class="page veil dark"><b class="song" aria-hidden="true">它来了</b><button type="button"><b>点一下开场</b>有音效，右上角能关</button></div>
+</main>
+
+<nav class="bar" aria-label="翻页">
+  <button class="turner fire-key" id="prev" type="button"><b class="song" aria-hidden="true">火</b><span><i>点击烧回</i>上一页</span></button>
+  <div class="middle">
+    <ol id="index"></ol>
+    <p id="ways"><span class="long">也可以在页面空白处：<b>按住鼠标划一刀</b>翻到下一页，<b>按住不动</b>烧回上一页</span><span class="short">空白处<b>划一刀</b>翻页，<b>按住</b>回去</span></p>
+  </div>
+  <button class="turner cut-key" id="next" type="button"><span><i>点击斩开</i><u>下一页</u></span><b class="song" aria-hidden="true">斩</b></button>
+  <p class="unseen" id="where" role="status"></p>
+</nav>
+<script type="module" src="js/site-6b0a4568.js" onerror="document.documentElement.className='no-pet'"></script>
+</body>
+</html>
