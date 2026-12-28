@@ -12,9 +12,9 @@
 
 ## 宣传片
 
-[![宣传片封面：一张图变成会动的桌宠](film/cover.jpg)](film/Photo2Pet-film-1080p60.mp4?raw=true)
+https://github.com/user-attachments/assets/c6b679f6-653a-4a3f-abcd-645411f6ba04
 
-27 秒，有声音。[下载 1080p 高清版（36 MB）](film/Photo2Pet-film-1080p60.mp4?raw=true)
+27 秒。播放时默认没有声音，点一下喇叭就有。[下载 1080p 高清版（23 MB）](film/Photo2Pet-film-1080p60.mp4?raw=true)
 
 ## 海报
 
